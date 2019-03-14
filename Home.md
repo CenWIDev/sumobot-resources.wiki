@@ -15,3 +15,6 @@ Welcome to the sumobot-resources wiki!
 * [Sparkfun Inventors Kit ($100)](https://www.sparkfun.com/products/14265) -- available to use free at IDEA center
 * [Adafruit Circuit Playground Express Advanced Pack ($100)](https://www.adafruit.com/product/2769)
 * [Adafruit Circuit Playground Express - Base Kit ($30)](https://www.adafruit.com/product/3517)
+
+## Lego Resources
+* Programming Lessons (http://ev3lessons.com/en/Lessons.html?tab=beginner)
