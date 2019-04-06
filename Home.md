@@ -1,12 +1,5 @@
 Welcome to the sumobot-resources wiki! 
 
-## Announcements:
-* **Saturday March 23**, travel to Milwaukee to see a FIRST Robotics Competition - contact < gbaier at charter.net > 
-* **Saturday April 6**, travel to Lacrosse for more FIRST robotics - contact < gbaier at charter.net > 
-
-## Online courses: 
-* [Building Arduino robots and devices](https://www.coursera.org/learn/arduino?ranMID=40328)
-
 ## Recommended books: 
 * [Vehicles - Braitenburg](https://www.amazon.com/Vehicles-Experiments-Psychology-Valentino-Braitenberg/dp/0262521121) -- available soon at the IDEA Center
 
