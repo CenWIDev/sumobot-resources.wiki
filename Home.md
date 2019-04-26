@@ -11,3 +11,5 @@ Welcome to the sumobot-resources wiki!
 
 ## Lego Resources
 * [EV3 Programming Lessons](http://ev3lessons.com/en/Lessons.html?tab=beginner)
+
+[[Learning Resources]]
