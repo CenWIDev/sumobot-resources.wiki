@@ -1,1 +1,2 @@
 * [Demystifying Arduino](https://codepen.io/daniel-packard/live/Qorxye) -- a very basic introduction to Arduino
+* [Distance Sensors](https://docs.google.com/presentation/d/1jwV-Y56C4ZuOaJqoETrCNYRXhBJJQ25mdKpGzB-vobM/edit?ts=5ccca7d9#slide=id.p) -- an overview of ultrasonic and IR distance sensors
