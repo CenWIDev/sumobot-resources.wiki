@@ -9,7 +9,7 @@ Welcome to the sumobot-resources wiki!
 * [Adafruit Circuit Playground Express Advanced Pack ($100)](https://www.adafruit.com/product/2769)
 * [Adafruit Circuit Playground Express - Base Kit ($30)](https://www.adafruit.com/product/3517)
 
-## Lego Resources
+## LEGO Mindstorms resources:
 * [SuGObot.com](http://www.sugobot.com) - LEGO sumobots
 * [EV3 Programming Lessons](http://ev3lessons.com/en/Lessons.html?tab=beginner)
 
